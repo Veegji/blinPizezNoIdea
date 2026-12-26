@@ -1,3 +1,4 @@
-.ctrls
+*.ctrls
+*.lnk
 _commit.py
 __pycache__/
