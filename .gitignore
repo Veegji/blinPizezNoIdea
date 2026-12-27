@@ -1,4 +1,5 @@
 *.ctrls
 *.lnk
 _commit.py
+_studio.py
 __pycache__/
