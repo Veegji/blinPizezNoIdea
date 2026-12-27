@@ -12,7 +12,7 @@
     "desktop_display_mode": "window",
     "web_scale_mode": "show_all",
     "asset": {
-        "current_scene": "",
+        "current_scene": "scene/scene1.scene",
         "sort_type": 1
     },
     "build": {

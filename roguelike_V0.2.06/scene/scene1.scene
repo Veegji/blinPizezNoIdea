@@ -1,0 +1,131 @@
+{
+    "1f03eab9-5681-46ae-a133-9ab28cb60921": {
+        "object": {
+            "script_path": "",
+            "clip_children": false,
+            "pivot": "center",
+            "pivot_x": 0.0,
+            "pivot_y": 0.0,
+            "collision_enabled": false,
+            "collision_type": "rect",
+            "collision_offset_x": 0.0,
+            "collision_offset_y": 0.0,
+            "collision_width": 0.0,
+            "collision_height": 0.0,
+            "collision_points": [],
+            "physics_enabled": false,
+            "physics_type": "dynamic",
+            "physics_mass": 1.0,
+            "physics_friction": 0.6,
+            "physics_elasticity": 0.2,
+            "physics_gravity_scale": 1.0,
+            "physics_fixed_rotation": false,
+            "physics_linear_damping": 0.0,
+            "physics_angular_damping": 0.0,
+            "physics_shape_type": "rect",
+            "physics_shape_offset_x": 0.0,
+            "physics_shape_offset_y": 0.0,
+            "physics_shape_width": 0.0,
+            "physics_shape_height": 0.0,
+            "physics_shape_points": [],
+            "name": "Canvas",
+            "type": "CANVAS",
+            "uuid": "1f03eab9-5681-46ae-a133-9ab28cb60921",
+            "x": 0,
+            "y": 0,
+            "pos": [
+                0,
+                0
+            ],
+            "width": 1280,
+            "height": 720,
+            "size": [
+                1280,
+                720
+            ],
+            "scale_x": 1,
+            "scale_y": 1,
+            "scale": [
+                1,
+                1
+            ],
+            "angle": 0,
+            "color": [
+                0,
+                0,
+                0,
+                255
+            ],
+            "visible": true
+        },
+        "children": [
+            {
+                "7bdca1f2-59e1-48d6-b9d6-2087415b16ec": {
+                    "object": {
+                        "script_path": "",
+                        "clip_children": false,
+                        "pivot": "center",
+                        "pivot_x": 0.0,
+                        "pivot_y": 0.0,
+                        "collision_enabled": false,
+                        "collision_type": "rect",
+                        "collision_offset_x": 0.0,
+                        "collision_offset_y": 0.0,
+                        "collision_width": 0.0,
+                        "collision_height": 0.0,
+                        "collision_points": [],
+                        "physics_enabled": false,
+                        "physics_type": "dynamic",
+                        "physics_mass": 1.0,
+                        "physics_friction": 0.6,
+                        "physics_elasticity": 0.2,
+                        "physics_gravity_scale": 1.0,
+                        "physics_fixed_rotation": false,
+                        "physics_linear_damping": 0.0,
+                        "physics_angular_damping": 0.0,
+                        "physics_shape_type": "rect",
+                        "physics_shape_offset_x": 0.0,
+                        "physics_shape_offset_y": 0.0,
+                        "physics_shape_width": 0.0,
+                        "physics_shape_height": 0.0,
+                        "physics_shape_points": [],
+                        "name": "Player",
+                        "type": "RECT",
+                        "uuid": "7bdca1f2-59e1-48d6-b9d6-2087415b16ec",
+                        "x": 615.0,
+                        "y": 335.0,
+                        "pos": [
+                            615.0,
+                            335.0
+                        ],
+                        "width": 50,
+                        "height": 50,
+                        "size": [
+                            50,
+                            50
+                        ],
+                        "scale_x": 1,
+                        "scale_y": 1,
+                        "scale": [
+                            1,
+                            1
+                        ],
+                        "angle": 0,
+                        "color": [
+                            255,
+                            255,
+                            255,
+                            255
+                        ],
+                        "visible": true,
+                        "border_top_left_radius": 0,
+                        "border_top_right_radius": 0,
+                        "border_bottom_left_radius": 0,
+                        "border_bottom_right_radius": 0
+                    },
+                    "children": []
+                }
+            }
+        ]
+    }
+}
