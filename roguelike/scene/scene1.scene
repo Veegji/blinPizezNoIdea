@@ -67,7 +67,7 @@
                         "pivot": "center",
                         "pivot_x": 0.0,
                         "pivot_y": 0.0,
-                        "collision_enabled": false,
+                        "collision_enabled": true,
                         "collision_type": "rect",
                         "collision_offset_x": 0.0,
                         "collision_offset_y": 0.0,
@@ -115,7 +115,7 @@
                             8,
                             0,
                             255,
-                            38
+                            0
                         ],
                         "visible": true,
                         "border_top_left_radius": 0,
@@ -175,7 +175,7 @@
                                         1,
                                         1
                                     ],
-                                    "angle": 0,
+                                    "angle": 0.0,
                                     "color": [
                                         255,
                                         255,
