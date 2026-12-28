@@ -47,9 +47,10 @@ class Game(studio.Game):
 
         vx: int = keys[pg.K_d] - keys[pg.K_a]; # v - vector;
         vy: int = keys[pg.K_s] - keys[pg.K_w]; # v - vector;
-        step: float = self.speed * dt * (self.DIAGONAL if vx and vy else self.NORM);
-        self.player.x += vx * step;
-        self.player.y += vy * step;
+        distance: float = self.speed * dt * (self.DIAGONAL if vx and vy else self.NORM);
+
+        self.player.x += vx * distance;
+        self.player.y += vy * distance;
 
         return (
             None

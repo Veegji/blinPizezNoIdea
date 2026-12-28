@@ -51,16 +51,288 @@
             ],
             "angle": 0,
             "color": [
-                0,
-                0,
-                0,
+                71,
+                71,
+                71,
                 255
             ],
             "visible": true
         },
         "children": [
             {
-                "7bdca1f2-59e1-48d6-b9d6-2087415b16ec": {
+                "a349f0d8-1f95-429c-bca9-809bc1cc501b": {
+                    "object": {
+                        "script_path": "",
+                        "clip_children": false,
+                        "pivot": "center",
+                        "pivot_x": 0.0,
+                        "pivot_y": 0.0,
+                        "collision_enabled": true,
+                        "collision_type": "rect",
+                        "collision_offset_x": 0.0,
+                        "collision_offset_y": 0.0,
+                        "collision_width": 72.0,
+                        "collision_height": 120.0,
+                        "collision_points": [],
+                        "physics_enabled": true,
+                        "physics_type": "kinematic",
+                        "physics_mass": 1.0,
+                        "physics_friction": 0.6,
+                        "physics_elasticity": 0.2,
+                        "physics_gravity_scale": 0.0,
+                        "physics_fixed_rotation": false,
+                        "physics_linear_damping": 0.0,
+                        "physics_angular_damping": 0.0,
+                        "physics_shape_type": "ellipse",
+                        "physics_shape_offset_x": 0.0,
+                        "physics_shape_offset_y": 0.0,
+                        "physics_shape_width": 72.0,
+                        "physics_shape_height": 120.0,
+                        "physics_shape_points": [],
+                        "name": "Player",
+                        "type": "RECT",
+                        "uuid": "a349f0d8-1f95-429c-bca9-809bc1cc501b",
+                        "x": 604.0,
+                        "y": 292.0,
+                        "pos": [
+                            604.0,
+                            292.0
+                        ],
+                        "width": 72.0,
+                        "height": 120.0,
+                        "size": [
+                            72.0,
+                            120.0
+                        ],
+                        "scale_x": 1.0,
+                        "scale_y": 1.0,
+                        "scale": [
+                            1.0,
+                            1.0
+                        ],
+                        "angle": 0,
+                        "color": [
+                            8,
+                            0,
+                            255,
+                            38
+                        ],
+                        "visible": true,
+                        "border_top_left_radius": 0,
+                        "border_top_right_radius": 0,
+                        "border_bottom_left_radius": 0,
+                        "border_bottom_right_radius": 0
+                    },
+                    "children": [
+                        {
+                            "51165fc3-d921-470a-8848-e0b11d1b2475": {
+                                "object": {
+                                    "script_path": "",
+                                    "clip_children": false,
+                                    "pivot": "center",
+                                    "pivot_x": 0.0,
+                                    "pivot_y": 0.0,
+                                    "collision_enabled": true,
+                                    "collision_type": "rect",
+                                    "collision_offset_x": 0.0,
+                                    "collision_offset_y": 0.0,
+                                    "collision_width": 128.0,
+                                    "collision_height": 128.0,
+                                    "collision_points": [],
+                                    "physics_enabled": false,
+                                    "physics_type": "dynamic",
+                                    "physics_mass": 1.0,
+                                    "physics_friction": 0.6,
+                                    "physics_elasticity": 0.2,
+                                    "physics_gravity_scale": 1.0,
+                                    "physics_fixed_rotation": false,
+                                    "physics_linear_damping": 0.0,
+                                    "physics_angular_damping": 0.0,
+                                    "physics_shape_type": "rect",
+                                    "physics_shape_offset_x": 0.0,
+                                    "physics_shape_offset_y": 0.0,
+                                    "physics_shape_width": 0.0,
+                                    "physics_shape_height": 0.0,
+                                    "physics_shape_points": [],
+                                    "name": "Right_hand",
+                                    "type": "IMAGE",
+                                    "uuid": "51165fc3-d921-470a-8848-e0b11d1b2475",
+                                    "x": 24.0,
+                                    "y": 16.0,
+                                    "pos": [
+                                        24.0,
+                                        16.0
+                                    ],
+                                    "width": 128,
+                                    "height": 128,
+                                    "size": [
+                                        128,
+                                        128
+                                    ],
+                                    "scale_x": 1,
+                                    "scale_y": 1,
+                                    "scale": [
+                                        1,
+                                        1
+                                    ],
+                                    "angle": 0,
+                                    "color": [
+                                        255,
+                                        255,
+                                        255,
+                                        255
+                                    ],
+                                    "visible": true,
+                                    "image_path": "image/_test/_TEST_CHARACTER_HAND.png",
+                                    "border_top_left_radius": 0,
+                                    "border_top_right_radius": 0,
+                                    "border_bottom_left_radius": 0,
+                                    "border_bottom_right_radius": 0
+                                },
+                                "children": []
+                            }
+                        },
+                        {
+                            "305be870-9698-462c-9740-881b44df5bb8": {
+                                "object": {
+                                    "script_path": "",
+                                    "clip_children": false,
+                                    "pivot": "center",
+                                    "pivot_x": 0.0,
+                                    "pivot_y": 0.0,
+                                    "collision_enabled": false,
+                                    "collision_type": "rect",
+                                    "collision_offset_x": 0.0,
+                                    "collision_offset_y": 0.0,
+                                    "collision_width": 0.0,
+                                    "collision_height": 0.0,
+                                    "collision_points": [],
+                                    "physics_enabled": false,
+                                    "physics_type": "dynamic",
+                                    "physics_mass": 1.0,
+                                    "physics_friction": 0.6,
+                                    "physics_elasticity": 0.2,
+                                    "physics_gravity_scale": 1.0,
+                                    "physics_fixed_rotation": false,
+                                    "physics_linear_damping": 0.0,
+                                    "physics_angular_damping": 0.0,
+                                    "physics_shape_type": "rect",
+                                    "physics_shape_offset_x": 0.0,
+                                    "physics_shape_offset_y": 0.0,
+                                    "physics_shape_width": 0.0,
+                                    "physics_shape_height": 0.0,
+                                    "physics_shape_points": [],
+                                    "name": "Left_hand",
+                                    "type": "IMAGE",
+                                    "uuid": "305be870-9698-462c-9740-881b44df5bb8",
+                                    "x": -80.0,
+                                    "y": 16.0,
+                                    "pos": [
+                                        -80.0,
+                                        16.0
+                                    ],
+                                    "width": 128,
+                                    "height": 128,
+                                    "size": [
+                                        128,
+                                        128
+                                    ],
+                                    "scale_x": 1,
+                                    "scale_y": 1,
+                                    "scale": [
+                                        1,
+                                        1
+                                    ],
+                                    "angle": 0,
+                                    "color": [
+                                        255,
+                                        255,
+                                        255,
+                                        255
+                                    ],
+                                    "visible": true,
+                                    "image_path": "image/_test/_TEST_CHARACTER_HAND.png",
+                                    "border_top_left_radius": 0,
+                                    "border_top_right_radius": 0,
+                                    "border_bottom_left_radius": 0,
+                                    "border_bottom_right_radius": 0
+                                },
+                                "children": []
+                            }
+                        },
+                        {
+                            "257f0287-033e-41c4-96c3-d37fe7f94800": {
+                                "object": {
+                                    "script_path": "",
+                                    "clip_children": false,
+                                    "pivot": "center",
+                                    "pivot_x": 0.0,
+                                    "pivot_y": 0.0,
+                                    "collision_enabled": false,
+                                    "collision_type": "rect",
+                                    "collision_offset_x": 0.0,
+                                    "collision_offset_y": 0.0,
+                                    "collision_width": 0.0,
+                                    "collision_height": 0.0,
+                                    "collision_points": [],
+                                    "physics_enabled": false,
+                                    "physics_type": "dynamic",
+                                    "physics_mass": 1.0,
+                                    "physics_friction": 0.6,
+                                    "physics_elasticity": 0.2,
+                                    "physics_gravity_scale": 1.0,
+                                    "physics_fixed_rotation": false,
+                                    "physics_linear_damping": 0.0,
+                                    "physics_angular_damping": 0.0,
+                                    "physics_shape_type": "rect",
+                                    "physics_shape_offset_x": 0.0,
+                                    "physics_shape_offset_y": 0.0,
+                                    "physics_shape_width": 0.0,
+                                    "physics_shape_height": 0.0,
+                                    "physics_shape_points": [],
+                                    "name": "Body",
+                                    "type": "IMAGE",
+                                    "uuid": "257f0287-033e-41c4-96c3-d37fe7f94800",
+                                    "x": -32.0,
+                                    "y": -8.0,
+                                    "pos": [
+                                        -32.0,
+                                        -8.0
+                                    ],
+                                    "width": 128,
+                                    "height": 128,
+                                    "size": [
+                                        128,
+                                        128
+                                    ],
+                                    "scale_x": 1,
+                                    "scale_y": 1,
+                                    "scale": [
+                                        1,
+                                        1
+                                    ],
+                                    "angle": 0,
+                                    "color": [
+                                        255,
+                                        255,
+                                        255,
+                                        255
+                                    ],
+                                    "visible": true,
+                                    "image_path": "image/_test/_TEST_CHARACTER.png",
+                                    "border_top_left_radius": 0,
+                                    "border_top_right_radius": 0,
+                                    "border_bottom_left_radius": 0,
+                                    "border_bottom_right_radius": 0
+                                },
+                                "children": []
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "7f7a1a75-5f40-43ca-b9ce-abca81d99af0": {
                     "object": {
                         "script_path": "",
                         "clip_children": false,
@@ -89,20 +361,20 @@
                         "physics_shape_width": 0.0,
                         "physics_shape_height": 0.0,
                         "physics_shape_points": [],
-                        "name": "Player",
-                        "type": "RECT",
-                        "uuid": "7bdca1f2-59e1-48d6-b9d6-2087415b16ec",
-                        "x": 615.0,
-                        "y": 335.0,
+                        "name": "World",
+                        "type": "NODE",
+                        "uuid": "7f7a1a75-5f40-43ca-b9ce-abca81d99af0",
+                        "x": 0.0,
+                        "y": 0.0,
                         "pos": [
-                            615.0,
-                            335.0
+                            0.0,
+                            0.0
                         ],
-                        "width": 50,
-                        "height": 50,
+                        "width": 100,
+                        "height": 100,
                         "size": [
-                            50,
-                            50
+                            100,
+                            100
                         ],
                         "scale_x": 1,
                         "scale_y": 1,
@@ -112,18 +384,959 @@
                         ],
                         "angle": 0,
                         "color": [
-                            255,
-                            255,
-                            255,
+                            144,
+                            147,
+                            153,
                             255
                         ],
-                        "visible": true,
-                        "border_top_left_radius": 0,
-                        "border_top_right_radius": 0,
-                        "border_bottom_left_radius": 0,
-                        "border_bottom_right_radius": 0
+                        "visible": true
                     },
-                    "children": []
+                    "children": [
+                        {
+                            "6b915315-a544-4d8f-8520-045705ebdc93": {
+                                "object": {
+                                    "script_path": "",
+                                    "clip_children": false,
+                                    "pivot": "center",
+                                    "pivot_x": 0.0,
+                                    "pivot_y": 0.0,
+                                    "collision_enabled": false,
+                                    "collision_type": "rect",
+                                    "collision_offset_x": 0.0,
+                                    "collision_offset_y": 0.0,
+                                    "collision_width": 0.0,
+                                    "collision_height": 0.0,
+                                    "collision_points": [],
+                                    "physics_enabled": false,
+                                    "physics_type": "dynamic",
+                                    "physics_mass": 1.0,
+                                    "physics_friction": 0.6,
+                                    "physics_elasticity": 0.2,
+                                    "physics_gravity_scale": 1.0,
+                                    "physics_fixed_rotation": false,
+                                    "physics_linear_damping": 0.0,
+                                    "physics_angular_damping": 0.0,
+                                    "physics_shape_type": "rect",
+                                    "physics_shape_offset_x": 0.0,
+                                    "physics_shape_offset_y": 0.0,
+                                    "physics_shape_width": 0.0,
+                                    "physics_shape_height": 0.0,
+                                    "physics_shape_points": [],
+                                    "name": "Room",
+                                    "type": "NODE",
+                                    "uuid": "6b915315-a544-4d8f-8520-045705ebdc93",
+                                    "x": 0,
+                                    "y": 0,
+                                    "pos": [
+                                        0,
+                                        0
+                                    ],
+                                    "width": 100,
+                                    "height": 100,
+                                    "size": [
+                                        100,
+                                        100
+                                    ],
+                                    "scale_x": 1,
+                                    "scale_y": 1,
+                                    "scale": [
+                                        1,
+                                        1
+                                    ],
+                                    "angle": 0,
+                                    "color": [
+                                        144,
+                                        147,
+                                        153,
+                                        255
+                                    ],
+                                    "visible": true
+                                },
+                                "children": [
+                                    {
+                                        "a4e920ae-c787-484f-b1a2-f8469d3d7228": {
+                                            "object": {
+                                                "script_path": "",
+                                                "clip_children": false,
+                                                "pivot": "center",
+                                                "pivot_x": 0.0,
+                                                "pivot_y": 0.0,
+                                                "collision_enabled": false,
+                                                "collision_type": "rect",
+                                                "collision_offset_x": 0.0,
+                                                "collision_offset_y": 0.0,
+                                                "collision_width": 0.0,
+                                                "collision_height": 0.0,
+                                                "collision_points": [],
+                                                "physics_enabled": false,
+                                                "physics_type": "dynamic",
+                                                "physics_mass": 1.0,
+                                                "physics_friction": 0.6,
+                                                "physics_elasticity": 0.2,
+                                                "physics_gravity_scale": 1.0,
+                                                "physics_fixed_rotation": false,
+                                                "physics_linear_damping": 0.0,
+                                                "physics_angular_damping": 0.0,
+                                                "physics_shape_type": "rect",
+                                                "physics_shape_offset_x": 0.0,
+                                                "physics_shape_offset_y": 0.0,
+                                                "physics_shape_width": 0.0,
+                                                "physics_shape_height": 0.0,
+                                                "physics_shape_points": [],
+                                                "name": "Tile",
+                                                "type": "NODE",
+                                                "uuid": "a4e920ae-c787-484f-b1a2-f8469d3d7228",
+                                                "x": 0,
+                                                "y": 0,
+                                                "pos": [
+                                                    0,
+                                                    0
+                                                ],
+                                                "width": 100,
+                                                "height": 100,
+                                                "size": [
+                                                    100,
+                                                    100
+                                                ],
+                                                "scale_x": 1,
+                                                "scale_y": 1,
+                                                "scale": [
+                                                    1,
+                                                    1
+                                                ],
+                                                "angle": 0,
+                                                "color": [
+                                                    144,
+                                                    147,
+                                                    153,
+                                                    255
+                                                ],
+                                                "visible": true
+                                            },
+                                            "children": [
+                                                {
+                                                    "09a1befa-8360-4a6c-a4f6-9f1dc2c7e6da": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": false,
+                                                            "physics_type": "dynamic",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 0.0,
+                                                            "physics_shape_height": 0.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "09a1befa-8360-4a6c-a4f6-9f1dc2c7e6da",
+                                                            "x": 860.0,
+                                                            "y": 488.0,
+                                                            "pos": [
+                                                                860.0,
+                                                                488.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "4a5f38f4-0d3f-4296-b614-c179eaf96fea": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "4a5f38f4-0d3f-4296-b614-c179eaf96fea",
+                                                            "x": 732.0,
+                                                            "y": 488.0,
+                                                            "pos": [
+                                                                732.0,
+                                                                488.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "9c8e45d0-c68c-48cd-b795-5a995f133d49": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "9c8e45d0-c68c-48cd-b795-5a995f133d49",
+                                                            "x": 988.0,
+                                                            "y": 488.0,
+                                                            "pos": [
+                                                                988.0,
+                                                                488.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "1ce4ac28-49f4-47c9-a907-6d08b40615b7": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "1ce4ac28-49f4-47c9-a907-6d08b40615b7",
+                                                            "x": 1115.0,
+                                                            "y": 360.0,
+                                                            "pos": [
+                                                                1115.0,
+                                                                360.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "885c27a2-95e8-4a86-ba66-8e4b9ca43d1d": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "885c27a2-95e8-4a86-ba66-8e4b9ca43d1d",
+                                                            "x": 732.0,
+                                                            "y": 104.0,
+                                                            "pos": [
+                                                                732.0,
+                                                                104.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "f3253953-3222-4306-845d-daa88ad34330": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "dynamic",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "f3253953-3222-4306-845d-daa88ad34330",
+                                                            "x": 732.0,
+                                                            "y": 232.0,
+                                                            "pos": [
+                                                                732.0,
+                                                                232.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "4920cbe9-aeef-42b1-a26b-672886d80969": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "4920cbe9-aeef-42b1-a26b-672886d80969",
+                                                            "x": 860.0,
+                                                            "y": 488.0,
+                                                            "pos": [
+                                                                860.0,
+                                                                488.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "518568c0-c9bf-4357-b2de-ecda13046efc": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "518568c0-c9bf-4357-b2de-ecda13046efc",
+                                                            "x": 1115.0,
+                                                            "y": 488.0,
+                                                            "pos": [
+                                                                1115.0,
+                                                                488.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "1d464ff1-bf7a-48cd-b20f-3e6de539460e": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "1d464ff1-bf7a-48cd-b20f-3e6de539460e",
+                                                            "x": 1115.0,
+                                                            "y": 232.0,
+                                                            "pos": [
+                                                                1115.0,
+                                                                232.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "b9a7e2f8-95e3-424e-a8a3-222208e1717b": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "b9a7e2f8-95e3-424e-a8a3-222208e1717b",
+                                                            "x": 1115.0,
+                                                            "y": 104.0,
+                                                            "pos": [
+                                                                1115.0,
+                                                                104.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "e11bd465-9ca7-4fe5-8a31-c57b09101cef": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "e11bd465-9ca7-4fe5-8a31-c57b09101cef",
+                                                            "x": 860.0,
+                                                            "y": 104.0,
+                                                            "pos": [
+                                                                860.0,
+                                                                104.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                },
+                                                {
+                                                    "26558312-3775-4b33-911e-666e6596f751": {
+                                                        "object": {
+                                                            "script_path": "",
+                                                            "clip_children": false,
+                                                            "pivot": "center",
+                                                            "pivot_x": 0.0,
+                                                            "pivot_y": 0.0,
+                                                            "collision_enabled": true,
+                                                            "collision_type": "rect",
+                                                            "collision_offset_x": 0.0,
+                                                            "collision_offset_y": 0.0,
+                                                            "collision_width": 128.0,
+                                                            "collision_height": 128.0,
+                                                            "collision_points": [],
+                                                            "physics_enabled": true,
+                                                            "physics_type": "static",
+                                                            "physics_mass": 1.0,
+                                                            "physics_friction": 0.6,
+                                                            "physics_elasticity": 0.2,
+                                                            "physics_gravity_scale": 1.0,
+                                                            "physics_fixed_rotation": false,
+                                                            "physics_linear_damping": 0.0,
+                                                            "physics_angular_damping": 0.0,
+                                                            "physics_shape_type": "rect",
+                                                            "physics_shape_offset_x": 0.0,
+                                                            "physics_shape_offset_y": 0.0,
+                                                            "physics_shape_width": 128.0,
+                                                            "physics_shape_height": 128.0,
+                                                            "physics_shape_points": [],
+                                                            "name": "Image",
+                                                            "type": "IMAGE",
+                                                            "uuid": "26558312-3775-4b33-911e-666e6596f751",
+                                                            "x": 988.0,
+                                                            "y": 104.0,
+                                                            "pos": [
+                                                                988.0,
+                                                                104.0
+                                                            ],
+                                                            "width": 128,
+                                                            "height": 128,
+                                                            "size": [
+                                                                128,
+                                                                128
+                                                            ],
+                                                            "scale_x": 1,
+                                                            "scale_y": 1,
+                                                            "scale": [
+                                                                1,
+                                                                1
+                                                            ],
+                                                            "angle": 0,
+                                                            "color": [
+                                                                255,
+                                                                255,
+                                                                255,
+                                                                255
+                                                            ],
+                                                            "visible": true,
+                                                            "image_path": "image/_test/_TESTPLATE_0.png",
+                                                            "border_top_left_radius": 0,
+                                                            "border_top_right_radius": 0,
+                                                            "border_bottom_left_radius": 0,
+                                                            "border_bottom_right_radius": 0
+                                                        },
+                                                        "children": []
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
                 }
             }
         ]
